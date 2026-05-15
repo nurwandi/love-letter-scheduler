@@ -1,0 +1,23 @@
+# Environment & secrets
+.env
+test.sh
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Lambda layer build
+lambda-layer/
+lambda-code.zip
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
