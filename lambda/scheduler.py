@@ -5,13 +5,13 @@ from datetime import datetime, timezone, timedelta
 
 ssm = boto3.client("ssm")
 
-WIB = timezone(timedelta(hours=7))
+AEST = timezone(timedelta(hours=10))
 PARAMETER_NAME = "/love-letter-scheduler/schedule"
 SEND_DAYS_PER_WEEK = 3
 
 
 def _get_current_week():
-    now = datetime.now(WIB)
+    now = datetime.now(AEST)
     return now.isocalendar()[1], now.weekday(), now
 
 

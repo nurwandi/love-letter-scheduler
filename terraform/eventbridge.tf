@@ -12,7 +12,7 @@ resource "aws_scheduler_schedule" "daily" {
   }
 
   schedule_expression          = "cron(0 6 * * ? *)"
-  schedule_expression_timezone = "Asia/Jakarta"
+  schedule_expression_timezone = "Australia/Melbourne"
 
   target {
     arn      = aws_lambda_function.love_letter.arn
