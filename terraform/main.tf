@@ -1,6 +1,6 @@
 terraform {
   cloud {
-    organization = "nurwandi"
+    organization = "koopa-kingdom"
 
     workspaces {
       name = "love-letter-scheduler"
