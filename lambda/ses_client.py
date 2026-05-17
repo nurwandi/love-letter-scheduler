@@ -15,7 +15,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     <tr><td align="center">
       <table width="500" cellpadding="0" cellspacing="0" style="background-color:#FFFFFF;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,0.08);">
         <tr><td style="background-color:#FF8C42;padding:24px;text-align:center;border-radius:12px 12px 0 0;">
-          <span style="font-size:36px;">\U0001f422</span>
+          <span style="font-size:36px;">\U0001f31f</span>
           <h1 style="margin:8px 0 0;color:#FFFFFF;font-size:22px;font-weight:normal;">Good Morning, Princess!</h1>
         </td></tr>
         <tr><td style="padding:32px 28px;">
