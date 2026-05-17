@@ -15,14 +15,14 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     <tr><td align="center">
       <table width="500" cellpadding="0" cellspacing="0" style="background-color:#FFFFFF;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,0.08);">
         <tr><td style="background-color:#FF8C42;padding:24px;text-align:center;border-radius:12px 12px 0 0;">
-          <span style="font-size:36px;">\U0001f31f</span>
+          <span style="font-size:36px;">\U0001f422</span>
           <h1 style="margin:8px 0 0;color:#FFFFFF;font-size:22px;font-weight:normal;">Good Morning, Princess!</h1>
         </td></tr>
         <tr><td style="padding:32px 28px;">
           <p style="color:#5D4037;font-size:16px;line-height:1.7;margin:0;">{message}</p>
         </td></tr>
         <tr><td style="padding:0 28px 28px;text-align:right;">
-          <p style="color:#FF8C42;font-size:14px;margin:0;font-style:italic;">With love,<br><strong>Bowser Jr. \U0001f47e</strong></p>
+          <p style="color:#FF8C42;font-size:14px;margin:0;font-style:italic;">With love,<br><strong>Bowser Jr. \U0001f422</strong></p>
         </td></tr>
       </table>
     </td></tr>
