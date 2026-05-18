@@ -7,7 +7,7 @@ ssm = boto3.client("ssm")
 
 AEST = timezone(timedelta(hours=10))
 PARAMETER_NAME = "/love-letter-scheduler/schedule"
-SEND_DAYS_PER_WEEK = 3
+SEND_DAYS_PER_WEEK = 5
 
 
 def _get_current_week():
