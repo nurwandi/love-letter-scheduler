@@ -26,6 +26,7 @@ EventBridge Scheduler (daily 6AM AEST) → Lambda (Python 3.12) → Groq API →
 | Key | Type | Sensitive | Description |
 |---|---|---|---|
 | `groq_api_key` | Terraform | Yes | Groq API key for AI message generation |
+| `sender_email` | Terraform | Yes | Sender email address (must be verified in SES) |
 | `recipient_email` | Terraform | Yes | Recipient email address |
 | `AWS_ACCESS_KEY_ID` | Environment | Yes | AWS credentials for Terraform provider |
 | `AWS_SECRET_ACCESS_KEY` | Environment | Yes | AWS credentials for Terraform provider |

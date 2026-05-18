@@ -13,7 +13,6 @@ variable "recipient_email" {
 variable "sender_email" {
   description = "Sender email address"
   type        = string
-  default     = "princeofkoopa@gmail.com"
 }
 
 variable "groq_api_key" {

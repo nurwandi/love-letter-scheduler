@@ -14,7 +14,7 @@ GIFS = [
     "https://media1.tenor.com/m/EzC5zWeG2VgAAAAC/bowser-jr-tantrum.gif",
 ]
 
-SENDER = os.environ.get("SENDER_EMAIL", "princeofkoopa@gmail.com")
+SENDER = os.environ["SENDER_EMAIL"]
 SENDER_NAME = "Bowser Jr."
 SUBJECT = "Good Morning, Princess! \u2b50"
 
